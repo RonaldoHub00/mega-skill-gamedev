@@ -27,6 +27,7 @@ precisa. Cada guia mora em `guias/<área>/<nome>/GUIDE.md` e pode ter `reference
    `planos/planejar-jogo`; `save-systems` vira `codigo/roblox-data-stores`;
    `input-systems` vira `sistemas/roblox-input`.
 4. Responda no idioma de quem pediu.
+5. A pasta `atalhos/` não tem guias: são skills-atalho (`/vfx`, `/fps`...) que o usuário copia para a pasta de skills e que apontam para os guias daqui.
 
 ## Regras de ouro (valem para tudo)
 
@@ -108,6 +109,12 @@ Todo guia de gênero fica em `guias/generos/<nome>/GUIDE.md`.
 | `guias/sistemas/roblox-teleport-matchmaking` | Lobby, partidas, vários lugares, grupos |
 | `guias/sistemas/roblox-text-chat` | Chat, comandos, filtro de texto obrigatório |
 | `guias/sistemas/roblox-world-building` | Mapas, terreno, iluminação por código, destruição |
+
+### Level design (mapas e fases)
+| Guia | Use quando |
+|---|---|
+| `guias/design/roblox-world-level-design` | Mundos, hubs, zonas, spawns, obbies, arenas, fluxo do jogador no Roblox |
+| `guias/design/level-design` | Métricas do jogador, portões de habilidade sem travar o jogo, ritmo da fase |
 
 ### VFX
 | Guia | Use quando |
